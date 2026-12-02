@@ -88,3 +88,11 @@ ubuntu/apparmor/0002-tests-handle-AppArmor-userns-mitigation.patch
 ubuntu/tst-spawn-coreutils-rs.patch
 CVE-2026-84243.patch
 s390x-alignment.patch
+s390x-8bit-generic-early-clobber.patch
+CVE-2026-100290.patch
+CVE-2026-115819.patch
+CVE-2026-121758.patch
+CVE-2026-124024.patch
+CVE-2026-126765.patch
+CVE-2026-136270-1.patch
+CVE-2026-136270-2.patch
