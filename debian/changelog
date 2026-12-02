@@ -1,3 +1,56 @@
+glibc (2.43-2ubuntu2.8) resolute-security; urgency=medium
+
+  [ Frank Heimes ]
+  * Fix segfault in 8bit-generic.c iconv modules like IBM1047 on s390x
+    (LP: #2176181)
+    - d/p/s390x-8bit-generic-early-clobber.patch: mark R_TMP as
+      early-clobber ("=&d") in __to_generic_vx, cherry-picked from upstream
+      commit ff45d05f [BZ #34952].
+
+  [ Marc Deslauriers ]
+  * SECURITY UPDATE: Double free after allocation failure in regcomp and
+    regexec
+    - debian/patches/CVE-2026-100290.patch: posix: Fix double free after
+      allocation failure in regcomp and regexec (BZ 34991, CVE-2026-100290) in
+      posix/Makefile, posix/regcomp.c, posix/regex_internal.c, posix/regexec.c,
+      posix/tst-regcomp-bracket-free.c.
+    - CVE-2026-100290
+  * SECURITY UPDATE: scanf %s and %[ one-byte buffer overflow in wide character
+    conversion
+    - debian/patches/CVE-2026-115819.patch: stdio-common: Fix double null
+      terminator in wide scanf %s and %[ (BZ 34989, CVE-2026-115819) in stdio-
+      common/Makefile, stdio-common/tst-wscanf-nul.c, stdio-common/vfscanf-
+      internal.c.
+    - CVE-2026-115819
+  * SECURITY UPDATE: ISO-2022-CN-EXT decoder may read past input
+    - debian/patches/CVE-2026-121758.patch: iconv: ISO-2022-CN-EXT: fix SO
+      handling without a designation (bug 34774) in iconvdata/iso-2022-cn-ext.c,
+      iconvdata/tst-iconv-iso-2022-cn-ext.c.
+    - CVE-2026-121758
+  * SECURITY UPDATE: IBM1390/IBM1399 encoders may read past input
+    - debian/patches/CVE-2026-124024.patch: iconvdata: IBM1390/IBM1399 encoders
+      read past input bounds (bug 34914) in iconvdata/Makefile,
+      iconvdata/ibm1364.c, iconvdata/tst-iconv-ibm1390.c.
+    - CVE-2026-124024
+  * SECURITY UPDATE: Double free after allocation failure in glob
+    - debian/patches/CVE-2026-126765.patch: posix: Fix double free after
+      allocation failure in glob (BZ 34993) in posix/Makefile, posix/glob.c,
+      posix/tst-glob-nospace.c.
+    - CVE-2026-126765
+  * SECURITY UPDATE: Privilege escalation in AT_SECURE programs using
+    OUTPUT_CHARSET environment variable
+    - debian/patches/CVE-2026-136270-pre1.patch: add gen-gconv-modules.mk
+      Makefile fragment in gen-gconv-modules.mk, localedata/Makefile.
+    - debian/patches/CVE-2026-136270-1.patch: intl: Add test for OUTPUT_CHARSET
+      in AT_SECURE programs (CVE-2026-136270) in intl/Makefile, intl/tst-
+      gettext-output-charset-secure.c, intl/tstoutcharset.po.
+    - debian/patches/CVE-2026-136270-2.patch: intl: Ignore OUTPUT_CHARSET in
+      AT_SECURE programs (CVE-2026-136270) in intl/dcigettext.c,
+      sysdeps/generic/unsecvars.h.
+    - CVE-2026-136270
+
+ -- Marc Deslauriers <marc.deslauriers@ubuntu.com>  Wed, 02 Dec 2026 13:34:46 -0500
+
 glibc (2.43-2ubuntu2.7) resolute-security; urgency=medium
 
   * SECURITY UPDATE: heap buffer overflow
