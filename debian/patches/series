@@ -49,6 +49,9 @@ hurd-i386/git-time_bits_i386.diff
 hurd-i386/git-time_bits_i386_32.diff
 hurd-i386/git-setreugid.diff
 hurd-i386/git-xfail-setpshared.diff
+hurd-i386/git-MSG_NOSIGNAL.diff
+hurd-i386/git-SA_RESETHAND_SIGILL.diff
+hurd-i386/git-gpt-partition
 
 i386/local-biarch.diff
 i386/unsubmitted-quiet-ldconfig.diff
@@ -81,3 +84,5 @@ any/local-ldconfig-ignore-ld.so.diff
 any/local-bootstrap-headers.diff
 any/local-test-install.diff
 any/local-cross.patch
+any/local-CVE-2026-136270-test.patch
+any/local-CVE-2026-136270-fix.patch

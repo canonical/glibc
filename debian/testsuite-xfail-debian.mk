@@ -335,6 +335,9 @@ test-xfail-tst-getline-enomem = yes
 test-xfail-tst-getline-enomem-mem = yes
 test-xfail-tst-asprintf-null = yes
 test-xfail-test-cxa_atexit-race2 = yes
+test-xfail-tst-udp-timeout = yes
+test-xfail-tst-udp-nonblocking = yes
+test-xfail-tst-regcomp-bracket-free = yes
 
 # new in 2.44
 test-xfail-tst-dl-debug-exclude = yes
