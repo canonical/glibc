@@ -338,6 +338,7 @@ test-xfail-test-cxa_atexit-race2 = yes
 test-xfail-tst-udp-timeout = yes
 test-xfail-tst-udp-nonblocking = yes
 test-xfail-tst-regcomp-bracket-free = yes
+test-xfail-tst-gettext-output-charset-secure = yes
 
 # new in 2.44
 test-xfail-tst-dl-debug-exclude = yes

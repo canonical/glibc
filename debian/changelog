@@ -1,3 +1,12 @@
+glibc (2.44-5) experimental; urgency=medium
+
+  [ Aurelien Jarno ]
+  * debian/patches/git-updates.diff: update from upstream stable branch:
+    - Fix tst-nscd-basic with toolchain defaulting to --no-as-needed
+    - Fix tst-nscd-basic with local resolver running on 127.0.0.1
+
+ -- Aurelien Jarno <aurel32@debian.org>  Mon, 14 Dec 2026 06:41:06 +0100
+
 glibc (2.44-4) experimental; urgency=medium
 
   * Merge sid changes.
@@ -70,6 +79,21 @@ glibc (2.44-1) experimental; urgency=medium
   * debian/patches/hurd-i386/submitted-net.diff: rebased.
 
  -- Aurelien Jarno <aurel32@debian.org>  Mon, 10 Aug 2026 15:02:03 +0200
+
+glibc (2.43-10) UNRELEASED; urgency=medium
+
+  [ Samuel Thibault ]
+  * debian/testsuite-xfail-debian.mk: Update hurd results.
+
+  [ Aurelien Jarno ]
+  * debian/patches/git-updates.diff: update from upstream stable branch:
+    - Drop debian/patches/local-CVE-2026-136270-fix.patch (upstreamed).
+    - Drop debian/patches/local-CVE-2026-136270-test.patch (upstreamed).
+    - Restore the caller's cancellation state in sem_open.
+    - Fix MB_CUR_MAX in locales with stateful converters (CVE-2026-146838).
+      Closes: #1157142.
+
+ -- Samuel Thibault <sthibault@debian.org>  Wed, 09 Dec 2026 00:57:43 +0100
 
 glibc (2.43-9) unstable; urgency=medium
 
