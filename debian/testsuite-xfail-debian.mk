@@ -350,6 +350,8 @@ test-xfail-tst-tls-allocation-failure-static-patched = yes
 test-xfail-tst-tls-debug-recursive = yes
 test-xfail-tst-cancel32 = yes
 test-xfail-tst-resolv-res_init-failure = yes
+test-xfail-tst-fts-cwdfd-follow = yes
+test-xfail-tst-fts-follow = yes
 
 # fixed in 2.44
 test-xfail-tst-map-32bit-1a = yes

@@ -1,3 +1,10 @@
+glibc (2.44-6) unstable; urgency=medium
+
+  [ Samuel Thibault ]
+  * debian/testsuite-xfail-debian.mk: Update hurd results.
+
+ -- Aurelien Jarno <aurel32@debian.org>  Wed, 16 Dec 2026 23:33:22 +0100
+
 glibc (2.44-5) experimental; urgency=medium
 
   [ Aurelien Jarno ]
@@ -80,7 +87,7 @@ glibc (2.44-1) experimental; urgency=medium
 
  -- Aurelien Jarno <aurel32@debian.org>  Mon, 10 Aug 2026 15:02:03 +0200
 
-glibc (2.43-10) UNRELEASED; urgency=medium
+glibc (2.43-10) unstable; urgency=medium
 
   [ Samuel Thibault ]
   * debian/testsuite-xfail-debian.mk: Update hurd results.
@@ -92,8 +99,20 @@ glibc (2.43-10) UNRELEASED; urgency=medium
     - Restore the caller's cancellation state in sem_open.
     - Fix MB_CUR_MAX in locales with stateful converters (CVE-2026-146838).
       Closes: #1157142.
+    - Fix double free in re_copy_regs (CVE-2026-145112).  Closes: #1157145.
+    - Fix inconsistent tie rounding in AdvSIMD pow/powf/powr/powrf functions.
+    - Fix check_matching return value on allocation failure.
+    - Fix a context leak and assert on crafted response from a DNS server with
+      RES_NOAAAA.
+    - Fix out-of-bound read with overlong server responses with RES_NOAAAA
+      response from a DNS server with RES_NOAAAA (CVE-2026-148716).  Closes:
+      #1157200.
 
- -- Samuel Thibault <sthibault@debian.org>  Wed, 09 Dec 2026 00:57:43 +0100
+  [ Florian Schmaus ]
+  * debian/debhelper.in/libc.{preinst,postinst}: only load debconf in
+    DPKG_ROOT if it is installed there.  Closes: #1157583.
+
+ -- Aurelien Jarno <aurel32@debian.org>  Wed, 16 Dec 2026 23:24:50 +0100
 
 glibc (2.43-9) unstable; urgency=medium
 
