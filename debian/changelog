@@ -1,3 +1,22 @@
+glibc (2.39-0ubuntu8.14) noble-security; urgency=medium
+
+  * SECURITY UPDATE: arbitrary message catalog load location via LANG var
+    - debian/patches/CVE-2026-146837.patch: catgets: restrict path traversal
+      in catopen in catgets/catgets.c, catgets/Makefile,
+      catgets/tst-catopen-path-traversal.c.
+    - CVE-2026-146837
+  * SECURITY UPDATE: buffer overflow in wcrtomb, wcsrtombs with CP1255
+    - debian/patches/CVE-2026-146838.patch: set MB_CUR_MAX to 3 for CP1255
+      and 2 for CP1258 in localedata/charmaps/CP1255, CP1258.
+    - CVE-2026-146838
+  * SECURITY UPDATE: crash via crafted DNS response with RES_NOAAAA
+    - debian/patches/CVE-2026-148716.patch: resolv: handle overlong server
+      responses in resolv/res-noaaaa.c, resolv/Makefile,
+      resolv/tst-resolv-noaaaa-truncated.c.
+    - CVE-2026-148716
+
+ -- Leonidas Da Silva Barbosa <leo.barbosa@canonical.com>  Mon, 21 Dec 2026 12:51:49 -0300
+
 glibc (2.39-0ubuntu8.13) noble-security; urgency=medium
 
   [ Frank Heimes ]
